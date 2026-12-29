@@ -1,0 +1,8 @@
+{
+  "description": "VoyageX, a travel package management website for exploring destinations and tourist attractions across Tamil Nadu, Kerala, Karnataka, Andhra Pradesh and Gujarat, viewing tour packages, sending booking enquiries, and managing content through an admin dashboard.",
+  "entry": "client/dist/index.html",
+  "name": "VoyageX",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "voyagex"
+}
